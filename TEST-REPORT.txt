@@ -11,3 +11,8 @@ PASS: Service Worker mock precache 17 assets, ลบ cache รุ่นก่อ
 PASS: HTTP 200 สำหรับ 17 ไฟล์หน้าเว็บและ resource, ลิงก์ใน HTML ถูกต้อง, icon PNG ทั้งสองขนาด
 PASS: ตรวจชื่อสถาบันในไฟล์ที่ส่งมอบ ไม่พบชื่อที่ต้องลบ
 NOT TESTED: การเรนเดอร์และติดตั้งบน Chromium จริง, responsive บนอุปกรณ์จริง และ offline จริงหลัง deploy เนื่องจากไม่มี binary Chromium ที่ใช้ได้ใน environment; ยังไม่ได้ deploy ขึ้น GitHub Pages
+
+V5 — Email Report
+PASS Node syntax; VM mock: all 21 lessons and 9 test sets; learner-specific score storage and report enqueue call
+PASS Private Apps Script VM mock: server-side allowlist, fixed recipient, right/wrong/unanswered score calculation, same report ID deduplicated, separate learner/subject round counters, receipt status
+NOT TESTED: real Apps Script deployment, cross-origin POST/receipt in live browser, actual email delivery, live offline queue. Setup and real-device verification required.
