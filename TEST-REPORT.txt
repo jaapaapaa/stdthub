@@ -5,3 +5,5 @@ stdthub PWA — รายงานตรวจสอบ
 ผ่าน: ความชื้น 36/48 = 75%, คะแนน 29/30, วิเคราะห์ข้อผิด 1 ข้อ, ทำซ้ำและลดจุดอ่อนเหลือ 0
 ผ่าน: บันทึกประวัติผ่าน localStorage mock, ไอคอน manifest มีอยู่, Service Worker install และ offline navigation fallback ผ่าน Cache mock
 ข้อจำกัด: ยังไม่ได้ทดสอบ end-to-end ใน Chromium จริง เพราะ executable ของ Chromium ในสภาพแวดล้อมไม่พร้อมเปิดทำงาน ไม่ได้ทดสอบการติดตั้ง/การเข้าผ่าน LINE บนอุปกรณ์จริง โปรดตรวจรับตาม README หลังเผยแพร่ HTTPS
+
+V2: 90 questions mapped to 12 teaching sections; JS syntax and mapping checked with Node. Browser/offline runtime not tested. Cache version v2; localStorage key unchanged.
