@@ -1,18 +1,7 @@
-STDTHUB V4 — ผลตรวจ 3 วิชา
-PASS: วิทยาศาสตร์ 8 บท / 29 หัวข้อย่อย / 90 ข้อ
-PASS: คณิตศาสตร์ 6 บท / 15 หัวข้อย่อย / 90 ข้อ
-PASS: ภาษาไทย 7 บท / 26 หัวข้อย่อย / 90 ข้อ
-PASS: 270 รหัสคำถามไม่ซ้ำภายในวิชา, 9 ชุด x 30, ทุกข้อมี 4 ตัวเลือกไม่ซ้ำและคำอธิบาย
-PASS: ทุกข้อจับคู่ไปยังหัวข้อย่อยหนึ่งหัวข้อที่ตรงบท และทั้ง 70 หัวข้อมีคำถามรองรับ
-PASS: ทุกหัวข้อมีความหมาย หลักการ/เหตุผล ตัวอย่าง และโจทย์ฝึกพร้อมคำตอบ
-PASS: Node syntax check ทุกไฟล์ JS; DOM/Canvas mock แสดงเนื้อหาก่อนกิจกรรมทุกบท วาดกราฟ/ภาพจำลอง และเรียกกิจกรรม
-PASS: ทดสอบคะแนนครบทั้ง 9 ชุด ชุดละ 30/30 เมื่อเลือกคำตอบที่กำหนด, บันทึกคะแนนแยกวิชา, ลิงก์ทบทวนหัวข้อ
-PASS: Service Worker mock precache 17 assets, ลบ cache รุ่นก่อน, โหลดหน้าและ JS ของทั้งสามวิชาในภาวะจำลอง offline
-PASS: HTTP 200 สำหรับ 17 ไฟล์หน้าเว็บและ resource, ลิงก์ใน HTML ถูกต้อง, icon PNG ทั้งสองขนาด
-PASS: ตรวจชื่อสถาบันในไฟล์ที่ส่งมอบ ไม่พบชื่อที่ต้องลบ
-NOT TESTED: การเรนเดอร์และติดตั้งบน Chromium จริง, responsive บนอุปกรณ์จริง และ offline จริงหลัง deploy เนื่องจากไม่มี binary Chromium ที่ใช้ได้ใน environment; ยังไม่ได้ deploy ขึ้น GitHub Pages
-
-V5 — Email Report
-PASS Node syntax; VM mock: all 21 lessons and 9 test sets; learner-specific score storage and report enqueue call
-PASS Private Apps Script VM mock: server-side allowlist, fixed recipient, right/wrong/unanswered score calculation, same report ID deduplicated, separate learner/subject round counters, receipt status
-NOT TESTED: real Apps Script deployment, cross-origin POST/receipt in live browser, actual email delivery, live offline queue. Setup and real-device verification required.
+STDTHUB V6 — Test report
+PASS: original V5 data.js, math-data.js, thai-data.js and QUESTION-MAPPING.csv identical bytes; all 270 questions and 21 lessons retained.
+PASS: JS syntax for all public files and private Apps Script.
+PASS: server VM mock setup temporary password deletion, keyed salted hashes, password verification, lockout after 5 mistakes for 15 minutes, invalid/missing token rejected, authenticated identity overrides client identity, scores computed from answer bank, per-user counters, report deduplication, logout and expiry, all three subjects.
+PASS: frontend VM mock Guest skips queue, separated Local Storage, registered offline queue, per-profile isolation, receipt removal, login token flow, password not persisted, privacy notice.
+PASS: public package has no supplied passwords, keywords or recipient address; local assets and precache references present.
+NOT TESTED: live Google Apps Script deployment, cross-origin login/report/receipt and delivery, rendering in a real browser, real PWA install/offline after update. No deployment or email sent in this task.

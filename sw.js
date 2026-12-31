@@ -1,5 +1,5 @@
-const CACHE='stdthub-hub-v5';
-const FILES=['./','./index.html','./math.html','./thai.html','./style.css?v=5','./math-style.css?v=5','./thai-style.css?v=5','./data.js?v=5','./app.js?v=5','./math-data.js?v=5','./math-app.js?v=5','./thai-data.js?v=5','./thai-app.js?v=5','./hub-update.js?v=5','./report-config.js?v=5','./report.js?v=5','./manifest.json','./icons/icon-192.png','./icons/icon-512.png'];
+const CACHE='stdthub-hub-v6';
+const FILES=['./','./index.html','./math.html','./thai.html','./style.css?v=6','./math-style.css?v=6','./thai-style.css?v=6','./data.js?v=6','./app.js?v=6','./math-data.js?v=6','./math-app.js?v=6','./thai-data.js?v=6','./thai-app.js?v=6','./hub-update.js?v=6','./report-config.js?v=6','./report.js?v=6','./manifest.json','./icons/icon-192.png','./icons/icon-512.png'];
 self.addEventListener('install',e=>e.waitUntil(caches.open(CACHE).then(c=>c.addAll(FILES.map(url=>new Request(url,{cache:'reload'})))).then(()=>self.skipWaiting())));
 self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(keys=>Promise.all(keys.filter(k=>/^(?:stdthub-(?:all|hub|science|math|thai)-v\d+|studyhub-science-v\d+)$/.test(k)&&k!==CACHE).map(k=>caches.delete(k)))).then(()=>self.clients.claim())));
 self.addEventListener('fetch',e=>{
