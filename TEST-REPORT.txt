@@ -1,9 +1,10 @@
-stdthub PWA — รายงานตรวจสอบ
-ผ่าน: JavaScript syntax check (app.js, data.js, sw.js)
-ผ่าน: ข้อสอบ 90 ข้อไม่ซ้ำข้อความ, 3 ฉบับ x 30, แต่ละฉบับครบ 8 หัวข้อ, 4 ตัวเลือกไม่ซ้ำ, มีคำอธิบาย
-ผ่าน: เรียกฟังก์ชันวาดภาพทั้ง 8 แบบจำลองและปรับค่าทดสอบด้วย Canvas mock โดยไม่พบ exception
-ผ่าน: ความชื้น 36/48 = 75%, คะแนน 29/30, วิเคราะห์ข้อผิด 1 ข้อ, ทำซ้ำและลดจุดอ่อนเหลือ 0
-ผ่าน: บันทึกประวัติผ่าน localStorage mock, ไอคอน manifest มีอยู่, Service Worker install และ offline navigation fallback ผ่าน Cache mock
-ข้อจำกัด: ยังไม่ได้ทดสอบ end-to-end ใน Chromium จริง เพราะ executable ของ Chromium ในสภาพแวดล้อมไม่พร้อมเปิดทำงาน ไม่ได้ทดสอบการติดตั้ง/การเข้าผ่าน LINE บนอุปกรณ์จริง โปรดตรวจรับตาม README หลังเผยแพร่ HTTPS
-
-V2: 90 questions mapped to 12 teaching sections; JS syntax and mapping checked with Node. Browser/offline runtime not tested. Cache version v2; localStorage key unchanged.
+stdthub PWA — รุ่นรวมวิทยาศาสตร์ + คณิตศาสตร์
+PASS: JavaScript syntax checks
+PASS: วิทยาศาสตร์ 3 × 30 ข้อ ครบ 8 หัวข้อ และคำนวณ RH
+PASS: คณิตศาสตร์ 3 × 30 ข้อ ครบ 6 หัวข้อ ทุกข้อมีตัวเลือก 4 ตัวไม่ซ้ำและคำอธิบาย
+PASS: Canvas mock วิทยาศาสตร์ 8 ห้องทดลอง และคณิตศาสตร์ 6 ห้องทดลอง, กราฟประกอบข้อสอบ 27 ข้อ
+PASS: ความชัน 2/4 = 0.5, เส้นแนวตั้งความชันไม่กำหนด
+PASS: ตรวจคะแนน 29/30, วิเคราะห์ข้อผิด, ฝึกซ้ำ, localStorage mock แยกวิชา
+PASS: Manifest และไฟล์ Cache 11 รายการ; Service Worker install/offline fallback (mock)
+PASS: ตรวจ archive ไม่พบข้อผิดพลาด
+LIMITATION: ยังไม่ทดสอบ end-to-end บน Chrome/Safari จริงหรือ LINE มือถือจริง เพราะ Chromium executable ไม่พร้อมใช้งานในสภาพแวดล้อมนี้ ให้ทดสอบตาม README หลังอัปเดต GitHub Pages
